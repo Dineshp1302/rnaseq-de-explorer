@@ -5,7 +5,7 @@ Interactive Shiny app for RNA-seq differential expression analysis with DESeq2: 
 
 An interactive R Shiny app for RNA-seq differential expression analysis. Upload a raw count matrix and a sample sheet, choose which groups to compare, and the app runs DESeq2 and lets you explore the results through interactive plots and a downloadable gene table — no coding required.
 
-**Live demo:** _add your shinyapps.io link here_
+**Live demo:** working on the link would be provide once everything is properly working. 
 
 **Dinesh** — [GitHub @Dineshp1302](https://github.com/Dineshp1302)<img width="1466" height="877" alt="Screenshot 2026-12-15 at 9 11 11 PM" src="https://github.com/user-attachments/assets/2682274b-4518-4a89-8320-6c73003092c5" />
 
