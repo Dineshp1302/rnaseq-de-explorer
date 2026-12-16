@@ -7,6 +7,7 @@ An interactive R Shiny app for RNA-seq differential expression analysis. Upload 
 
 **Live demo:** _add your shinyapps.io link here_
 
+**Dinesh** — [GitHub @Dineshp1302](https://github.com/Dineshp1302)<img width="1466" height="877" alt="Screenshot 2026-12-15 at 9 11 11 PM" src="https://github.com/user-attachments/assets/2682274b-4518-4a89-8320-6c73003092c5" />
 
 ## Features
 
@@ -101,5 +102,4 @@ deseq2-shiny-explorer/
 This project is licensed under the MIT License; see the [LICENSE](LICENSE) file for details. The example dataset belongs to its original authors and is provided through NCBI GEO.
 
 ## Author
-
-**Dinesh** — [GitHub @Dineshp1302](https://github.com/Dineshp1302)<img width="1466" height="877" alt="Screenshot 2026-12-15 at 9 11 11 PM" src="https://github.com/user-attachments/assets/2682274b-4518-4a89-8320-6c73003092c5" />
+Dinesh Pradhan
